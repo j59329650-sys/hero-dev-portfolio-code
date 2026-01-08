@@ -26,13 +26,17 @@
     font-size: 20px;
     font-weight: bold;
     color: white;
+    cursor: pointer;
 }
 
 
 /*main style */
 
   header{
-    background-color: #fae8dc;
+    background-color: #fcede4;
+    background: url("../images/developer.png") , url("../images/header_bg.png") , #fcede4;
+    background-position: top left,bottom right;
+    background-repeat: no-repeat;
     padding-top: 50px;
   }
  
@@ -64,7 +68,10 @@ nav .menu a{
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
+ }
+ #banner.banner-content{
+    max-width: 585px;
+ }
 #banner.banner-content h2{
     font-size:45px ;
     font-weight: 600;
@@ -77,5 +84,18 @@ nav .menu a{
     color: #181818;
     margin-bottom: 20px;
 
+}
+#banner.banner-content p{
+    font-size: 18px;
+    color: #757575;
+    line-height: 30px;
+    margin-bottom: 30px;
+    vertical-align: middle;
+}
+
+
+
+#banner .banner-image img{
+    max-width: 585px;
 }
   
